@@ -1,0 +1,66 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.example.toku"
+4    android:versionCode="1"
+5    android:versionName="1.0.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="21"
+9        android:targetSdkVersion="34" />
+10    <!--
+11         Flutter needs it to communicate with the running application
+12         to allow setting breakpoints, to provide hot reload, etc.
+13    -->
+14    <uses-permission android:name="android.permission.INTERNET" />
+14-->E:\projects\toku_app\android\app\src\debug\AndroidManifest.xml:6:5-66
+14-->E:\projects\toku_app\android\app\src\debug\AndroidManifest.xml:6:22-64
+15
+16    <application
+16-->E:\projects\toku_app\android\app\src\main\AndroidManifest.xml:3:4-25:19
+17        android:debuggable="true"
+18        android:extractNativeLibs="true"
+19        android:icon="@mipmap/ic_launcher"
+19-->E:\projects\toku_app\android\app\src\main\AndroidManifest.xml:5:9-43
+20        android:label="toku" >
+20-->E:\projects\toku_app\android\app\src\main\AndroidManifest.xml:4:9-29
+21        <activity
+21-->E:\projects\toku_app\android\app\src\main\AndroidManifest.xml:6:9-18:12
+22            android:name="com.example.toku.MainActivity"
+22-->E:\projects\toku_app\android\app\src\main\AndroidManifest.xml:7:5-49
+23            android:configChanges="orientation|keyboardHidden|keyboard|screenSize|smallestScreenSize|locale|layoutDirection|fontScale|screenLayout|density|uiMode"
+23-->E:\projects\toku_app\android\app\src\main\AndroidManifest.xml:10:5-155
+24            android:exported="true"
+24-->E:\projects\toku_app\android\app\src\main\AndroidManifest.xml:13:5-28
+25            android:hardwareAccelerated="true"
+25-->E:\projects\toku_app\android\app\src\main\AndroidManifest.xml:11:5-39
+26            android:launchMode="singleTop"
+26-->E:\projects\toku_app\android\app\src\main\AndroidManifest.xml:8:5-35
+27            android:theme="@style/LaunchTheme"
+27-->E:\projects\toku_app\android\app\src\main\AndroidManifest.xml:9:5-39
+28            android:windowSoftInputMode="adjustResize" > <!-- 👈 required for Android 12+ -->
+28-->E:\projects\toku_app\android\app\src\main\AndroidManifest.xml:12:5-47
+29            <intent-filter>
+29-->E:\projects\toku_app\android\app\src\main\AndroidManifest.xml:14:5-17:21
+30                <action android:name="android.intent.action.MAIN" />
+30-->E:\projects\toku_app\android\app\src\main\AndroidManifest.xml:15:9-60
+30-->E:\projects\toku_app\android\app\src\main\AndroidManifest.xml:15:17-58
+31
+32                <category android:name="android.intent.category.LAUNCHER" />
+32-->E:\projects\toku_app\android\app\src\main\AndroidManifest.xml:16:9-68
+32-->E:\projects\toku_app\android\app\src\main\AndroidManifest.xml:16:19-66
+33            </intent-filter>
+34        </activity>
+35
+36        <!--
+37             Don't delete the meta-data below.
+38             This is used by the Flutter tool to generate GeneratedPluginRegistrant.java
+39        -->
+40        <meta-data
+40-->E:\projects\toku_app\android\app\src\main\AndroidManifest.xml:22:9-24:33
+41            android:name="flutterEmbedding"
+41-->E:\projects\toku_app\android\app\src\main\AndroidManifest.xml:23:13-44
+42            android:value="2" />
+42-->E:\projects\toku_app\android\app\src\main\AndroidManifest.xml:24:13-30
+43    </application>
+44
+45</manifest>

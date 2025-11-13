@@ -1,0 +1,18 @@
+pluginManagement {
+    repositories {
+        google()
+        mavenCentral()
+        gradlePluginPortal()
+        // Tell Gradle to use the Flutter SDK's local plugin
+        includeBuild("C:/src/flutter/packages/flutter_tools/gradle")
+    }
+}
+
+plugins {
+    id "com.android.application" version "8.1.2" apply false
+    id "org.jetbrains.kotlin.android" version "1.9.23" apply false
+    id "dev.flutter.flutter-gradle-plugin" apply false
+}
+
+rootProject.name = "toku_app"
+include(":app")

@@ -1,0 +1,8 @@
+com.example.toku.app-pngs-0 E:\Flutter\projects\toku_app\android\app\build\generated\res\pngs\release
+com.example.toku.app-resValues-1 E:\Flutter\projects\toku_app\android\app\build\generated\res\resValues\release
+com.example.toku.app-packageReleaseResources-2 E:\Flutter\projects\toku_app\android\app\build\intermediates\incremental\release\packageReleaseResources\merged.dir
+com.example.toku.app-packageReleaseResources-3 E:\Flutter\projects\toku_app\android\app\build\intermediates\incremental\release\packageReleaseResources\stripped.dir
+com.example.toku.app-merged-not-compiled-resources-4 E:\Flutter\projects\toku_app\android\app\build\intermediates\merged-not-compiled-resources\release
+com.example.toku.app-merged_res-5 E:\Flutter\projects\toku_app\android\app\build\intermediates\merged_res\release
+com.example.toku.app-main-6 E:\Flutter\projects\toku_app\android\app\src\main\res
+com.example.toku.app-release-7 E:\Flutter\projects\toku_app\android\app\src\release\res
